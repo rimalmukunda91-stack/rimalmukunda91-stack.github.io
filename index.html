@@ -1,501 +1,110 @@
 <!DOCTYPE html>
-
 <html lang="ne">
-
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta name="description" content="Mukunda Rimal - Official Personal Website">
-
-<title>Mukunda Rimal | Personal Website</title>
-
-<style>
-
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-html { scroll-behavior: smooth; }
-
-body {
-
-  font-family: Arial, "Noto Sans Devanagari", sans-serif;
-
-  background: #f5f7fb;
-
-  color: #18263d;
-
-  line-height: 1.7;
-
-}
-
-nav {
-
-  display: flex;
-
-  justify-content: space-between;
-
-  align-items: center;
-
-  padding: 18px 7%;
-
-  background: white;
-
-  position: sticky;
-
-  top: 0;
-
-  z-index: 10;
-
-  box-shadow: 0 2px 12px #0000000c;
-
-}
-
-.logo {
-
-  font-size: 25px;
-
-  font-weight: bold;
-
-  color: #2057a4;
-
-}
-
-.navlinks {
-
-  display: flex;
-
-  align-items: center;
-
-  gap: 22px;
-
-}
-
-nav a {
-
-  text-decoration: none;
-
-  color: #26354d;
-
-  font-size: 14px;
-
-}
-
-.lang {
-
-  border: 0;
-
-  background: #2057a4;
-
-  color: white;
-
-  padding: 9px 15px;
-
-  border-radius: 20px;
-
-  cursor: pointer;
-
-}
-
-.hero {
-
-  background: linear-gradient(135deg,#142c50,#2865b5);
-
-  color: white;
-
-  padding: 105px 20px;
-
-  text-align: center;
-
-}
-
-.avatar {
-
-  width: 105px;
-
-  height: 105px;
-
-  border: 3px solid #ffffffaa;
-
-  border-radius: 50%;
-
-  display: grid;
-
-  place-items: center;
-
-  margin: 0 auto 22px;
-
-  font-size: 34px;
-
-  font-weight: bold;
-
-  background: #ffffff20;
-
-}
-
-.hero h1 {
-
-  font-size: clamp(32px,6vw,55px);
-
-  margin-bottom: 12px;
-
-}
-
-.hero p {
-
-  font-size: 19px;
-
-  color: #dceaff;
-
-}
-
-.hero .tagline {
-
-  margin-top: 15px;
-
-  font-size: 15px;
-
-}
-
-section {
-
-  max-width: 1000px;
-
-  margin: auto;
-
-  padding: 75px 22px;
-
-}
-
-.section-title {
-
-  text-align: center;
-
-  font-size: 32px;
-
-  color: #1c4e8c;
-
-  margin-bottom: 30px;
-
-}
-
-.card {
-
-  background: white;
-
-  padding: 35px;
-
-  border-radius: 18px;
-
-  box-shadow: 0 8px 30px #1b315010;
-
-  text-align: center;
-
-}
-
-.card p {
-
-  font-size: 17px;
-
-  color: #536176;
-
-}
-
-.cards {
-
-  display: grid;
-
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-
-  gap: 20px;
-
-}
-
-.small-card {
-
-  background: white;
-
-  padding: 27px;
-
-  border-radius: 15px;
-
-  box-shadow: 0 5px 20px #1b315010;
-
-  text-align: center;
-
-}
-
-.small-card h3 {
-
-  color: #2057a4;
-
-  margin-bottom: 10px;
-
-}
-
-.small-card p {
-
-  color: #667085;
-
-}
-
-.contact {
-
-  text-align: center;
-
-  background: #eaf1fa;
-
-  border-radius: 18px;
-
-  padding: 40px 20px;
-
-}
-
-footer {
-
-  text-align: center;
-
-  background: #142c50;
-
-  color: white;
-
-  padding: 25px 15px;
-
-}
-
-footer p { font-size: 14px; }
-
-@media(max-width:650px) {
-
-  nav { padding: 14px 4%; }
-
-  .navlinks { gap: 10px; }
-
-  nav a { font-size: 12px; }
-
-  .hero { padding: 85px 15px; }
-
-  section { padding: 55px 18px; }
-
-  .card { padding: 25px 18px; }
-
-}
-
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mukunda Rimal — Personal website, ideas, entrepreneurship, technology and creativity.">
+  <meta name="theme-color" content="#102b52">
+  <title>Mukunda Rimal | Personal Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#102b52;--blue:#2463c5;--sky:#eaf2ff;--ink:#17243a;--muted:#64748b;--paper:#f6f8fc;--white:#fff;--line:#e6ebf3;--shadow:0 18px 55px rgba(16,43,82,.10)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans","Noto Sans Devanagari",sans-serif;line-height:1.7}
+    body.ne{font-family:"Noto Sans Devanagari","DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;font-size:1.16rem;letter-spacing:-.04em;color:var(--navy)}
+    .brand span{color:var(--blue)}
+    .navlinks{display:flex;align-items:center;gap:26px;color:#41516a;font-size:.93rem;font-weight:600}
+    .navlinks a:hover{color:var(--blue)}
+    .navright{display:flex;align-items:center;gap:10px}
+    .lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font-weight:700;color:var(--navy);cursor:pointer}
+    .menu{display:none;border:0;background:transparent;font-size:1.5rem}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#102b52 0%,#174780 55%,#2869c7 100%);color:white;padding:88px 0 96px}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.13);border-radius:50%;width:430px;height:430px;right:-130px;top:-210px}
+    .hero:after{width:560px;height:560px;right:-180px;top:-270px}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:60px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#d9e8ff;font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+    .dot{width:8px;height:8px;border-radius:50%;background:#70e1bd;box-shadow:0 0 0 5px rgba(112,225,189,.14)}
+    h1{font-size:clamp(2.8rem,6vw,5rem);line-height:1.08;letter-spacing:-.055em;margin:18px 0 14px}
+    .hero p{font-size:clamp(1.05rem,2vw,1.25rem);color:#e3edff;max-width:620px;margin:0 0 30px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:999px;font-weight:700;transition:.2s}
+    .btn.primary{background:#fff;color:var(--navy)}
+    .btn.secondary{border:1px solid rgba(255,255,255,.4);color:#fff}
+    .btn:hover{transform:translateY(-2px)}
+    .portrait-wrap{justify-self:center;position:relative}
+    .portrait-ring{width:min(310px,70vw);aspect-ratio:1;border-radius:50%;padding:9px;background:linear-gradient(145deg,#fff,#9dc5ff);box-shadow:0 25px 65px rgba(0,0,0,.24)}
+    .portrait{width:100%;height:100%;object-fit:cover;object-position:center 30%;border-radius:50%;border:5px solid #fff;background:#fff}
+    .photo-note{position:absolute;bottom:8px;right:-22px;background:#fff;color:var(--navy);padding:10px 16px;border-radius:14px;font-size:.82rem;font-weight:800;box-shadow:var(--shadow)}
+    section{padding:82px 0}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 42px}
+    .kicker{font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--blue)}
+    h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.2;letter-spacing:-.04em;color:var(--navy);margin:8px 0 12px}
+    .section-head p{color:var(--muted);margin:0}
+    .about-card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(26px,5vw,52px);box-shadow:var(--shadow);max-width:900px;margin:auto}
+    .about-card p{color:#43516a;margin:0 0 17px;font-size:1.02rem}
+    .quote{margin-top:28px;padding:20px 24px;border-left:4px solid var(--blue);background:var(--sky);border-radius:0 16px 16px 0;color:var(--navy);font-weight:800;font-size:1.12rem}
+    .interests{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+    .interest{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+    .interest .ico{font-size:1.5rem}
+    .interest h3{margin:8px 0 4px;color:var(--navy);font-size:1rem}
+    .interest p{margin:0;color:var(--muted);font-size:.9rem}
+    .social-section{background:#fff}
+    .social-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+    .social{border:1px solid var(--line);border-radius:18px;padding:20px 12px;text-align:center;transition:.2s;background:#fff}
+    .social:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d9f5}
+    .social .symbol{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;margin:0 auto 10px;background:var(--sky);color:var(--blue);font-weight:800;font-size:1.1rem}
+    .social strong{display:block;color:var(--navy)}
+    .social small{color:var(--muted)}
+    .contact-card{background:linear-gradient(130deg,#102b52,#1b4e8e);color:#fff;border-radius:26px;padding:clamp(28px,5vw,52px);display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;box-shadow:var(--shadow)}
+    .contact-card h2{color:#fff;margin-top:8px}
+    .contact-card p{color:#d9e7fb}
+    .contact-list{display:grid;gap:12px}
+    .contact-item{display:flex;align-items:center;gap:13px;padding:14px 16px;border:1px solid rgba(255,255,255,.18);border-radius:14px;background:rgba(255,255,255,.07);overflow-wrap:anywhere}
+    .contact-item span:first-child{font-size:1.2rem}
+    .contact-item small{display:block;color:#bcd1ef;font-size:.75rem}
+    .contact-item strong{font-size:.95rem}
+    footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.88rem}
+    footer strong{color:var(--navy)}
+    .top{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;box-shadow:var(--shadow);font-size:1.2rem}
+    @media(max-width:800px){.navlinks{display:none}.menu{display:block}.hero{padding:65px 0 72px}.hero-grid{grid-template-columns:1fr;text-align:center;gap:40px}.hero p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.portrait-wrap{grid-row:1}.portrait-ring{width:235px}.photo-note{right:-10px}.interests{grid-template-columns:1fr}.social-grid{grid-template-columns:repeat(2,1fr)}.contact-card{grid-template-columns:1fr}}
+    @media(max-width:420px){.wrap{width:min(100% - 28px,1120px)}.nav{height:66px}.brand{font-size:1rem}.hero{padding-top:48px}.social-grid{gap:10px}.social{padding:16px 8px}}
+  </style>
 </head>
-
-<body>
-
-<nav>
-
-  <div class="logo">MR.</div>
-
-  <div class="navlinks">
-
-    <a href="#home" data-en="Home" data-ne="गृहपृष्ठ">गृहपृष्ठ</a>
-
-    <a href="#about" data-en="About" data-ne="परिचय">परिचय</a>
-
-    <a href="#vision" data-en="Vision" data-ne="दृष्टिकोण">दृष्टिकोण</a>
-
-    <button class="lang" onclick="toggleLanguage()">English</button>
-
+<body class="ne">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">MUKUNDA<span>.</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#home" data-ne="गृहपृष्ठ" data-en="Home">गृहपृष्ठ</a>
+      <a href="#about" data-ne="मेरो परिचय" data-en="About">मेरो परिचय</a>
+      <a href="#social" data-ne="सामाजिक सञ्जाल" data-en="Social">सामाजिक सञ्जाल</a>
+      <a href="#contact" data-ne="सम्पर्क" data-en="Contact">सम्पर्क</a>
+    </nav>
+    <div class="navright">
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
+      <button class="menu" type="button" aria-label="Menu" onclick="document.querySelector('.navlinks').style.display=document.querySelector('.navlinks').style.display==='flex'?'none':'flex'">☰</button>
+    </div>
   </div>
-
-</nav>
-
-<header class="hero" id="home">
-
-  <div class="avatar">MR</div>
-
-  <h1 data-en="Hello, I'm Mukunda Rimal."
-
-      data-ne="नमस्कार, म मुकुन्द रिमाल।">
-
-      नमस्कार, म मुकुन्द रिमाल।
-
-  </h1>
-
-  <p data-en="Welcome to My Personal Website"
-
-     data-ne="मेरो व्यक्तिगत वेबसाइटमा स्वागत छ।">
-
-     मेरो व्यक्तिगत वेबसाइटमा स्वागत छ।
-
-  </p>
-
-  <p class="tagline"
-
-     data-en="My Identity • My Journey • My Vision"
-
-     data-ne="मेरो पहिचान • मेरो यात्रा • मेरो दृष्टिकोण">
-
-     मेरो पहिचान • मेरो यात्रा • मेरो दृष्टिकोण
-
-  </p>
-
 </header>
 
-<section id="about">
-
-  <h2 class="section-title"
-
-      data-en="About Me"
-
-      data-ne="मेरो परिचय">मेरो परिचय</h2>
-
-  <div class="card">
-
-    <p data-en="Namaste! I am Mukunda Rimal. Welcome to my personal website. This is my digital space where I share my identity, interests, thoughts and future vision. Thank you for visiting."
-
-       data-ne="नमस्कार! म मुकुन्द रिमाल। मेरो व्यक्तिगत वेबसाइटमा यहाँलाई हार्दिक स्वागत छ। यो मेरो पहिचान, रुचि, विचार र भविष्यको दृष्टिकोण साझा गर्ने डिजिटल स्थान हो। यहाँ आउनुभएकोमा धन्यवाद।">
-
-       नमस्कार! म मुकुन्द रिमाल। मेरो व्यक्तिगत वेबसाइटमा यहाँलाई हार्दिक स्वागत छ। यो मेरो पहिचान, रुचि, विचार र भविष्यको दृष्टिकोण साझा गर्ने डिजिटल स्थान हो। यहाँ आउनुभएकोमा धन्यवाद।
-
-    </p>
-
-  </div>
-
-</section>
-
-<section id="journey">
-
-  <h2 class="section-title"
-
-      data-en="My Journey"
-
-      data-ne="मेरो यात्रा">मेरो यात्रा</h2>
-
-  <div class="cards">
-
-    <div class="small-card">
-
-      <h3 data-en="My Identity" data-ne="मेरो पहिचान">मेरो पहिचान</h3>
-
-      <p data-en="A little about who I am."
-
-         data-ne="म को हुँ भन्ने मेरो परिचय।">
-
-         म को हुँ भन्ने मेरो परिचय।
-
-      </p>
-
-    </div>
-
-    <div class="small-card">
-
-      <h3 data-en="My Interests" data-ne="मेरा रुचिहरू">मेरा रुचिहरू</h3>
-
-      <p data-en="Things I enjoy learning and exploring."
-
-         data-ne="मलाई सिक्न र नयाँ कुरा जान्न मन पर्ने विषयहरू।">
-
-         मलाई सिक्न र नयाँ कुरा जान्न मन पर्ने विषयहरू।
-
-      </p>
-
-    </div>
-
-    <div class="small-card">
-
-      <h3 data-en="My Experiences" data-ne="मेरा अनुभवहरू">मेरा अनुभवहरू</h3>
-
-      <p data-en="Experiences and lessons from life."
-
-         data-ne="जीवनबाट प्राप्त अनुभव र सिकाइहरू।">
-
-         जीवनबाट प्राप्त अनुभव र सिकाइहरू।
-
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-<section id="vision">
-
-  <h2 class="section-title"
-
-      data-en="My Vision"
-
-      data-ne="मेरो दृष्टिकोण">मेरो दृष्टिकोण</h2>
-
-  <div class="card">
-
-    <p data-en="I believe in continuous learning, personal growth and building a meaningful future. Every new day is an opportunity to learn something new and move forward."
-
-       data-ne="म निरन्तर सिकाइ, व्यक्तिगत विकास र अर्थपूर्ण भविष्य निर्माणमा विश्वास गर्छु। हरेक नयाँ दिन केही नयाँ सिक्ने र अगाडि बढ्ने अवसर हो।">
-
-       म निरन्तर सिकाइ, व्यक्तिगत विकास र अर्थपूर्ण भविष्य निर्माणमा विश्वास गर्छु। हरेक नयाँ दिन केही नयाँ सिक्ने र अगाडि बढ्ने अवसर हो।
-
-    </p>
-
-  </div>
-
-</section>
-
-<section id="contact">
-
-  <div class="contact">
-
-    <h2 class="section-title"
-
-        data-en="Contact Me"
-
-        data-ne="सम्पर्क गर्नुहोस्">सम्पर्क गर्नुहोस्</h2>
-
-    <p data-en="Thank you for visiting my website."
-
-       data-ne="मेरो वेबसाइट भ्रमण गर्नुभएकोमा धन्यवाद।">
-
-       मेरो वेबसाइट भ्रमण गर्नुभएकोमा धन्यवाद।
-
-    </p>
-
-  </div>
-
-</section>
-
-<footer>
-
-  <p>© 2026 Mukunda Rimal</p>
-
-  <p data-en="All Rights Reserved."
-
-     data-ne="सर्वाधिकार सुरक्षित।">सर्वाधिकार सुरक्षित।</p>
-
-</footer>
-
-<script>
-
-let currentLanguage = "ne";
-
-function toggleLanguage() {
-
-  currentLanguage = currentLanguage === "ne" ? "en" : "ne";
-
-  document.documentElement.lang = currentLanguage;
-
-  document.querySelectorAll("[data-en]").forEach(element => {
-
-    element.textContent =
-
-      element.getAttribute("data-" + currentLanguage);
-
-  });
-
-  document.querySelector(".lang").textContent =
-
-    currentLanguage === "ne" ? "English" : "नेपाली";
-
-}
-
-</script>
-
-</body>
-
-</html>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span><span data-ne="मेरो व्यक्तिगत वेबसाइटमा स्वागत छ" data-en="WELCOME TO MY PERSONAL WEBSITE">मेरो व्यक्तिगत वेबसाइटमा स्वागत छ</span></div>
+        <h1 data-ne="नमस्कार, म मुकुन्द रिमाल" data-en="Hello, I'm Mukunda Rimal">नमस्कार, म मुकुन्द रिमाल</h1>
+        <p data-ne="प्रविधि, व्यवसाय, उद्यमशीलता र नयाँ सम्भावनाको खोजीमा निरन्तर अघि बढिरहेको एक नेपाली।" data-en="A Nepali enthusiast exploring technology, business, entrepreneurship and new possibilities.">प्रविधि, व्यवसाय, उद्यमशीलता र नयाँ सम्भावनाको खोजीमा निरन्तर अघि बढिरहेको एक नेपाली।</p>
+        <div class="actions">
+          <a class="btn primary" href="#about" data-ne="मेरो बारेमा" data-en="About Me">मेरो बारेमा</a>
+          <a class="btn secondary" href="#contact" data-ne="सम्पर्क गर्नुहोस्" data-en="Get in Touch">सम्पर्क गर्नुहोस्</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
